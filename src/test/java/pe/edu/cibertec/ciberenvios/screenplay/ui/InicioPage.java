@@ -7,6 +7,14 @@ public class InicioPage {
 
     public static final Target SALUDO = Target.the("saludo de bienvenida")
             .located(AppiumBy.id("lbl_bienvenida"));
+    public static final Target ENVIAR = Target.the("botón Enviar paquete")
+            .located(AppiumBy.id("btn_enviar"));
+
+    public static final Target CODIGO = Target.the("campo código de envío")
+            .located(AppiumBy.id("inp_codigo"));
+
+    public static final Target RASTREAR = Target.the("botón Rastrear")
+            .located(AppiumBy.id("btn_rastrear"));
 
     private InicioPage() {
     }
