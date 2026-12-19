@@ -1,0 +1,5 @@
+Resultados de la prueba de rendimiento (GET https://quickpizza.grafana.com/api/quotes)
+
+Peticiones ejecutadas: 50
+Tiempo promedio: 185 ms
+Porcentaje de error: 0.00 %
